@@ -27,4 +27,8 @@ ob, so the X-Real-IP header will be already set.
       KC_HOSTNAME_URL: "https://orthweb.digihunch.com/keycloak"
       KC_HOSTNAME_ADMIN_URL: "https://orthweb.digihunch.com/keycloak"
 ```
-
+6. If image sharing workflow is configured, also change the following environment variables for authorization service:
+```
+      PUBLIC_ORTHANC_ROOT: "https://orthweb.digihunch.com/orthanc/"
+      PUBLIC_LANDING_ROOT: "https://orthweb.digihunch.com/orthanc/ui/app/token-landing.html"
+```
